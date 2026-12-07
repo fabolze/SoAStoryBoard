@@ -1,0 +1,14 @@
+=== Rat von Elysia ===
+
+- Politische Institution Elysias. Die Bindung der Schattenwirkungen und
+  der erste Schutz der Welt gehen auf die historischen Hüter zurück.
+- Der Rat lässt Raznah nach dem Ritual zunächst leben und fortgehen.
+  Eine spätere Notfallsitzung beschließt seine Rückholung. Die Sorge
+  vor Schatteneinfluss und die drohende Aufdeckung der Verschleppungen
+  prägen die Entscheidung. Roznoh begleitet die Truppe, um seinen
+  Bruder vor radikaleren Kräften zu schützen.
+- Die Beteiligung einzelner Kreise und der Wissensstand des Gesamtrats
+  bleiben offen (E06, E08). Im weiteren Handlungsbogen können Teile
+  des Rates für eine dauerhafte Verdrängung des Schattens eintreten.
+
+Siehe „Raznahs Ritual und der Rat“ in timeline.md.

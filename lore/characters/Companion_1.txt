@@ -1,0 +1,11 @@
+=== Companion 1 | Arbeitsname ===
+
+- Reisender Schwertkämpfer und in Stadt 1 bekannter Abenteurer.
+  Seine Herkunft liegt im bisherigen Entwurf in einer südlichen
+  oder östlichen Menschen- beziehungsweise Hafenregion.
+- Er trifft Mainy zufällig im Wald, hilft bei der Rettung des
+  Holzfällers und reist anschließend nach Stadt 1 weiter.
+- Im ersten Stadt-Dungeon stirbt er, als sich der Boss als stärker
+  und unberechenbarer erweist als erwartet. Mainy erlebt, wie schnell
+  die Abenteuerlust in Trauer und Hilflosigkeit umschlagen kann.
+  Der Ablauf des spielbaren Kampfes ist offen (E11).

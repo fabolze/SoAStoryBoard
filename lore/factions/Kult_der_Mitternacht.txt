@@ -1,0 +1,13 @@
+=== Kult der Mitternacht ===
+
+- Der Kult bildet sich im bisherigen Plot später um Raznah, nachdem
+  er Shanoir oder dessen Grenze erreicht hat. Er tritt im weiteren
+  Reiseverlauf als Gegnerfraktion auf.
+- Der Entwurf sieht eine Suche nach Splittern, Knotenpunkten und
+  Schattenartefakten sowie das Ziel vor, Vakariel zu befreien.
+  Vakariel hält sich weiterhin verborgen in Elysia auf.
+- Die innere Einheit des Kults, Raznahs Stellung und Motive, der
+  Zweck der Splitter und die Bedeutung der Befreiung sind offen
+  (E05, E13).
+
+Siehe story-arcs/03_weiterer_kapitelbogen.txt.

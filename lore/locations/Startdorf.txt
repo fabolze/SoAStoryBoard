@@ -1,0 +1,29 @@
+=== Startdorf auf Altrail ===
+
+- Die weitgehend selbstversorgende Siedlung liegt nahe Wasser, fruchtbarem
+  Land und Wald. Jagd, Holz und Landwirtschaft sichern die Versorgung.
+  Mainy kennt die Haushalte aus seinem Kräuteralltag. Im Gasthof hört er
+  Geschichten von außerhalb.
+- Der bisherige Siedlungsentwurf zählt 113 Einwohner samt Angehörigen.
+
+  Schmiedefamilie              4
+  Landwirtschaft             82
+  Holzfäller                   6
+  Jäger                        6
+  Kräuterhaushalt              3
+  Schneider                    5
+  Gasthof und Wundversorgung   7
+  Gesamt                     113
+
+- Das Dorf verkauft Erzeugnisse, Holz und Kräuter nach Stadt 1.
+  Unter deren Bürgermeister verschlechtern sich die Ankaufpreise.
+- Eine südliche Hafenstadt liegt seit ungefähr zwei Jahrzehnten oder
+  länger weitgehend verlassen oder zerstört da. Dadurch erreicht
+  weniger Händlerverkehr das Dorf und es organisiert Warentransporte
+  selbst. Ursache, Erkundung und Wiederaufbau sind unausgearbeitet.
+- Die verbotene Ruine mit dem alten Portal liegt zu Fuß etwa
+  eineinhalb bis zwei Stunden vom Dorf entfernt, räumlich getrennt
+  vom Sumpf. Kapitel 1 zeigt den Abzweig zur Ruine. Die Rettung
+  des Holzfällers führt über den anderen Weg in den Sumpf.
+
+Der Handel führt nach Stadt 1 (locations/Stadt_1.txt).

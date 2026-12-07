@@ -1,0 +1,11 @@
+=== Elysia ===
+
+- Überwiegend von der Lichtseite geprägte Welt. Ihre historischen Hüter
+  nutzten gebundene Schattenströme aus der Teleportationsebene für ihren
+  Schutz. Der Rat ist die spätere politische Institution.
+- Welche Portalzutritte die Barrieren abwehren, steht in
+  lore-entries/essenzstroeme.md. Die konkreten Folgen von Raznahs Ritual
+  für Elysia bleiben offen (E07).
+- Nach seiner Verbannung lebt Vakariel verborgen in Elysias
+  unterirdischen Bereichen und alten Portalnetzen. Die elysianische
+  Überlieferung über seinen Fall ist Teil der Weltgeschichte (E04).

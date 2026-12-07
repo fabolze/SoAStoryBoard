@@ -1,0 +1,29 @@
+=== Mainy ===
+
+- Mainy ist zu Spielbeginn 21 und sammelt Kräuter im Startdorf auf
+  Altrail. Er will mehr von der Welt sehen und andere schützen können.
+  Ronalds Tod prägt seine Abenteuersehnsucht und sein frühes Feindbild
+  gegenüber Schatten.
+- Auf Autorenebene stammt Mainy aus Shanoir. Er wurde mit etwa zwei
+  Jahren verschleppt und Lilia übergeben. Seine Familie kennt seine
+  wahre Herkunft nicht. Biologische Familie und Gründe seiner
+  Auswahl sind offen (E06).
+
+Familie
+- Lilia, 61, ist seine liebevolle und überfürsorgliche Ziehmutter.
+  Ihr Mann Rowan war Soldat und starb vor Mainys Ankunft.
+- Hilde, 81, ist seine Ziehoma. Sie unterstützt seine Selbstständigkeit
+  und bewahrt die Erinnerung an Ronald.
+- Ronald, sein Ziehgroßvater, war früher Abenteurer und vermittelte
+  Mainy Schwertgrundlagen. Er starb mit 66 bei der Verteidigung des
+  Dorfes, als Mainy etwa sechs war.
+
+Entwicklung
+- Die Holzfällerrettung stärkt Mainys Vertrauen in die eigenen
+  Fähigkeiten. Companion 1s Tod in Stadt 1 erschüttert seine romantische
+  Vorstellung vom Abenteuer. Die Reise entsteht aus Mainys Entscheidungen.
+- Im bisherigen Entwurf widersteht Mainy künstlich durch Schatten
+  hervorgerufener Angst und Panik besser. Er kann das für Mut halten. Eine
+  Veränderung während der Verschleppung ist die angedachte Ursache.
+  Trauer, Schuld, Hilflosigkeit und Angst um andere treffen ihn weiterhin.
+  Umfang, Ursache und Zeitpunkt der Erkenntnis sind offen (E10).

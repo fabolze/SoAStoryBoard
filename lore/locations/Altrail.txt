@@ -1,0 +1,13 @@
+=== Altrail ===
+
+- Später entstandene Welt und zentraler Schauplatz der Handlung.
+  Auf Altrail liegen Mainys Startdorf, Stadt 1 und der
+  Ressourcenkonflikt zwischen Menschen und Zwergen im Nordosten.
+- In der Portalregion nahe dem Startdorf gelangen bei Raznahs
+  Verfolgung Schattenwesen nach Altrail. Ein Wesen erreicht das
+  Dorf und Ronald stirbt bei dessen Verteidigung.
+- Im älteren Entwurf wehrte eine Heldengruppe aus der Pen-and-Paper-
+  Vorgeschichte Angriffe auf Altrail ab. Ihre Einordnung in die
+  neue Chronik ist unausgearbeitet.
+
+Siehe locations/Startdorf.txt und „Portalvorfall und Ronald“ in timeline.md.

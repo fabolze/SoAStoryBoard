@@ -1,0 +1,10 @@
+=== Teleportationsebene ===
+
+- Die Ebene liegt zwischen Raum und Zeit und verbindet Welten und
+  Portalsysteme.
+- Hier wurden die Wirkungen dreier Schattenabbilder gebunden. Die
+  Auswirkungen der Bindung stehen in lore-entries/essenzstroeme.md,
+  Raznahs Ritual und seine Folgen in timeline.md.
+- Die Aktivierungsregeln, der genaue Portalweg des Vorfalls nahe
+  Mainys Dorf und die Voraussetzungen sicherer späterer Nutzung
+  bleiben offen (E09).

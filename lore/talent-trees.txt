@@ -1,0 +1,31 @@
+=== Talente und Kampf ===
+
+Designstand aus der Lore-Lesefassung vom 1. November 2026.
+Die Angaben beschreiben Spielregeln und Entwurfsstände.
+
+Builds und Kampf
+- Jeder Charakter kann jeden Talentbaum nutzen. Mischformen und reine
+  Companion-Unterstützung sind möglich. Companions dürfen die
+  Hauptschadensquelle sein. Langsame und defensive Gruppen sollen
+  ohne verpflichtende DPS-Checks spielbar bleiben.
+- Spielmechanische Ausrüstung trägt die Spielerfigur. Sie kann auch
+  den aktiven Companion verstärken. Kleidung und Waffen in der
+  Handlung gehören zur Darstellung der Figuren.
+- Levelobergrenze 100, insgesamt 100 Talentpunkte ab Level 1 und bis
+  zu acht gleichzeitig ausgerüstete aktive Fähigkeiten. Talente sind
+  frei kombinierbar. Für Talentbäume und erlernbare Meistertalente
+  sind keine zusätzlichen Obergrenzen vorgesehen.
+- Mana ist die einzige benannte Ressource. Schaden skaliert mit
+  Physical Attack oder Magic Attack.
+- Schadenstypen sind Slashing, Piercing, Blunt, Fire, Water, Air,
+  Earth, Poison, Psychic, Light und Shadow. Arcane Archer ist ein
+  Baumname. Für die entsprechenden Effekte ist vorerst Light vorgesehen.
+
+Entwurfsstand und offene Fragen
+- Arcane Archer und Rogue liegen als Baumstände vor. Luminary v0.1
+  ist ein KI-Entwurf. Ein Tankbaum ist als weiterer Schritt vorgesehen.
+- Die konkrete technische Form der Fallen und die Einordnung älterer
+  Companion-Gegenstände sind offen (E16).
+- Fiktionale Lernwege und die Grenzen von Heilung, Schutz und einer
+  möglichen Rückkehr vom Tod sind weiterhin offen (E15). Der Name
+  eines Talents legt die Grenzen der Weltmagie nicht fest.

@@ -1,0 +1,14 @@
+=== Stadt 1 | Arbeitsname ===
+
+- Handelsstadt auf Altrail und Ziel der Reise aus Mainys Startdorf.
+  Das Dorf liefert Landwirtschaftsprodukte, Holz und Kräuter. Unter
+  dem amtierenden Bürgermeister verschlechtern sich die Ankaufpreise.
+- Die Stadt dehnt sich in den Wald aus. Die Tiere verlieren Lebensraum
+  und geraten mit den Menschen außerhalb der Stadt aneinander. Die
+  Stadt nennt diese Menschen Banditen. Zu ihnen gehören Wanderer,
+  Aussteiger, Abenteurer und auch Gesetzlose.
+- Wut-Essenz verschärft den Konflikt. Der Bürgermeister versucht, die
+  Auswirkungen unauffällig beseitigen zu lassen und den Handel zu
+  schützen. Die Sichtweisen beider Gruppen führen zum selben Dungeon.
+
+Siehe story-arcs/02_kapitel_2_stadt_1.txt.

@@ -1,0 +1,35 @@
+=== Kapitel 1 | Vom Dorfalltag zum Aufbruch ===
+
+1. Dorfalltag und Tutorial
+   Das Intro vermittelt allgemein bekanntes Weltwissen. Der spielbare
+   Einstieg beginnt mit dem 21-jährigen Mainy. Hilde bittet ihn,
+   Kräuter aus dem Garten zu holen. Ein Eberjunges führt zum ersten
+   Kampf und zum Tutorial.
+
+2. Die Suche vorbereiten
+   Der Sohn eines Holzfällers meldet seinen Vater nach einem
+   ungewöhnlichen Ebervorfall als vermisst. Mainy kennt die Gegend
+   und meldet sich freiwillig. Der Schmied setzt sein rostiges
+   Schwert instand oder ersetzt es. Die Jäger leihen ihm einen Bogen.
+   Kräuter dienen der Versorgung.
+
+3. Durch den Wald
+   Mainy trifft zufällig Companion 1, einen reisenden Schwertkämpfer.
+   Sie suchen gemeinsam. Am Abzweig erklärt Mainy, dass der andere Weg
+   zur verbotenen Ruine führt. Beide setzen die Suche Richtung Sumpf fort.
+
+4. Rettung im Sumpf
+   Eine Schattenvariante eines dort gewöhnlichen fleischfressenden
+   Pflanzenmonsters hält den Holzfäller fest. Die lokale Essenzwirkung
+   erklärt die Veränderung der Pflanze. Mainy und Companion 1 besiegen
+   sie und bringen den Mann zurück. Die Ursache des Eberverhaltens
+   bleibt offen.
+
+5. Rückkehr und Aufbruch
+   Das Dorf feiert die Rettung. Companion 1 reist Richtung Stadt 1
+   weiter. Mainy will ihm folgen. Lilia bittet ihn zu warten, Hilde
+   warnt vor Überstürzung. Er schläft eine Nacht darüber und bricht
+   am nächsten Tag aus eigener Entscheidung auf.
+
+Dialoge, Questzustände und Belohnungen sind auszuarbeiten.
+Die Vorgeschichte steht unter „Portalvorfall und Ronald“ in timeline.md.
